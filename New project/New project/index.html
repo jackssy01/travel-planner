@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>途策 Travel Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand">
+          <span class="brand-mark">T</span>
+          <div>
+            <strong>途策</strong>
+            <span>Travel Planner</span>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <a class="active" href="#planner">行程工作台</a>
+          <a href="#destinations">目的地库</a>
+          <a href="#schedule">每日安排</a>
+          <a href="#budget">预算中心</a>
+        </nav>
+
+        <div class="side-panel">
+          <p>本次计划</p>
+          <strong id="tripTitle">东京 5 日</strong>
+          <span id="tripSummary">轻松城市探索 · 2 人</span>
+        </div>
+      </aside>
+
+      <main>
+        <section class="hero" id="planner">
+          <img src="assets/hero-travel.png" alt="旅行计划平台主视觉" />
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">智能旅行计划平台</p>
+            <h1>把目的地、预算和每日安排放到同一个工作台。</h1>
+            <p class="hero-copy">
+              选择城市、旅行节奏和预算偏好，快速生成可调整的日程草案，并同步查看花费结构。
+            </p>
+            <div class="hero-actions">
+              <button class="primary-action" id="generateBtn">生成推荐行程</button>
+              <button class="ghost-action" id="resetBtn">重置偏好</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace">
+          <form class="planner-panel" aria-label="旅行偏好">
+            <div class="field">
+              <label for="destination">目的地</label>
+              <select id="destination">
+                <option value="tokyo">东京</option>
+                <option value="seoul">首尔</option>
+                <option value="bangkok">曼谷</option>
+                <option value="lisbon">里斯本</option>
+                <option value="kkkl" selected>亚庇 + 吉隆坡</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="days">天数</label>
+              <input id="days" type="number" min="2" max="10" value="7" />
+            </div>
+
+            <div class="field">
+              <label for="travelers">人数</label>
+              <input id="travelers" type="number" min="1" max="8" value="2" />
+            </div>
+
+            <div class="field">
+              <label for="pace">旅行节奏</label>
+              <select id="pace">
+                <option value="relaxed">轻松</option>
+                <option value="balanced" selected>均衡</option>
+                <option value="packed">充实</option>
+              </select>
+            </div>
+
+            <div class="field wide">
+              <label for="budgetRange">每日预算 / 人</label>
+              <div class="range-row">
+                <input id="budgetRange" type="range" min="300" max="2200" step="100" value="900" />
+                <output id="budgetValue">¥900</output>
+              </div>
+            </div>
+          </form>
+
+          <section class="metrics" aria-label="计划摘要">
+            <article>
+              <span>预计总预算</span>
+              <strong id="totalBudget">¥9,000</strong>
+            </article>
+            <article>
+              <span>已选体验</span>
+              <strong id="savedCount">3 项</strong>
+            </article>
+            <article>
+              <span>每日安排</span>
+              <strong id="dayCount">5 天</strong>
+            </article>
+          </section>
+
+          <section class="content-grid">
+            <div class="destination-section" id="destinations">
+              <div class="section-heading">
+                <div>
+                  <p class="eyebrow">目的地库</p>
+                  <h2>精选体验</h2>
+                </div>
+                <div class="filter-tabs" role="tablist" aria-label="体验类型筛选">
+                  <button class="active" type="button" data-filter="all">全部</button>
+                  <button type="button" data-filter="culture">文化</button>
+                  <button type="button" data-filter="food">美食</button>
+                  <button type="button" data-filter="nature">自然</button>
+                </div>
+              </div>
+              <div class="destination-list" id="destinationList"></div>
+              <div class="plan-block">
+                <div class="section-heading compact">
+                  <div>
+                    <p class="eyebrow">多方案选择</p>
+                    <h2>三种一周玩法</h2>
+                  </div>
+                </div>
+                <div class="option-list" id="optionList"></div>
+              </div>
+              <div class="restaurant-block">
+                <div class="section-heading compact">
+                  <div>
+                    <p class="eyebrow">Google Maps</p>
+                    <h2>5.0 餐厅候选</h2>
+                  </div>
+                </div>
+                <div class="restaurant-list" id="restaurantList"></div>
+              </div>
+              <div class="stay-block">
+                <div class="section-heading compact">
+                  <div>
+                    <p class="eyebrow">住宿与餐饮</p>
+                    <h2>酒店区域和吃饭安排</h2>
+                  </div>
+                </div>
+                <div class="stay-list" id="stayList"></div>
+                <div class="food-list" id="foodList"></div>
+              </div>
+            </div>
+
+            <aside class="budget-panel" id="budget">
+              <div class="section-heading compact">
+                <div>
+                  <p class="eyebrow">预算中心</p>
+                  <h2>费用拆分</h2>
+                </div>
+              </div>
+              <div class="budget-chart" aria-label="预算拆分图">
+                <span style="--size: 42%; --color: #2f7d73">住宿</span>
+                <span style="--size: 28%; --color: #e38d35">餐饮</span>
+                <span style="--size: 18%; --color: #4d78a8">交通</span>
+                <span style="--size: 12%; --color: #9c6b45">体验</span>
+              </div>
+              <div class="budget-lines">
+                <p><span>住宿</span><strong id="hotelBudget">¥3,780</strong></p>
+                <p><span>餐饮</span><strong id="foodBudget">¥2,520</strong></p>
+                <p><span>交通</span><strong id="transportBudget">¥1,620</strong></p>
+                <p><span>体验</span><strong id="activityBudget">¥1,080</strong></p>
+              </div>
+            </aside>
+          </section>
+
+          <section class="schedule" id="schedule">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">每日安排</p>
+                <h2>可调整行程</h2>
+              </div>
+              <button class="secondary-action" id="optimizeBtn" type="button">按距离优化</button>
+            </div>
+            <div class="day-tabs" id="dayTabs" role="tablist" aria-label="选择行程日期"></div>
+            <div class="timeline" id="timeline"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
