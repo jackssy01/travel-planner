@@ -374,15 +374,35 @@ output {
   gap: 14px;
 }
 
-.restaurant-block {
+.plan-block,
+.guide-block,
+.restaurant-block,
+.stay-block,
+.flight-block {
   margin-top: 24px;
   padding-top: 22px;
   border-top: 1px solid var(--line);
 }
 
-.restaurant-list {
+.option-list,
+.guide-list,
+.restaurant-list,
+.stay-list,
+.food-list,
+.flight-list {
   display: grid;
   gap: 12px;
+}
+
+.option-list,
+.guide-list,
+.stay-list,
+.flight-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.food-list {
+  margin-top: 14px;
 }
 
 .destination-card {
@@ -416,6 +436,79 @@ output {
   background: #dbe3df;
 }
 
+.option-card,
+.guide-card,
+.stay-card,
+.food-card,
+.flight-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: #fbfcfb;
+}
+
+.option-card,
+.guide-card,
+.flight-card {
+  display: grid;
+  gap: 12px;
+}
+
+.option-card strong,
+.flight-card strong {
+  color: var(--teal-dark);
+  line-height: 1.45;
+}
+
+.option-card ul,
+.guide-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.option-card li,
+.guide-card li {
+  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0 10px;
+  background: #eef4f1;
+  color: #36504b;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.stay-card span {
+  color: var(--clay);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.stay-card div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.stay-card a {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 8px;
+  padding: 0 10px;
+  background: #eef4f1;
+  color: var(--teal-dark);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
 .restaurant-card {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -437,13 +530,28 @@ output {
   font-size: 16px;
 }
 
+.option-card h3,
+.guide-card h3,
+.stay-card h3,
+.food-card h3,
+.flight-card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
 .destination-card p {
   margin: 0;
   color: var(--muted);
   line-height: 1.55;
 }
 
-.restaurant-card p {
+.option-card p,
+.guide-card p,
+.restaurant-card p,
+.stay-card p,
+.food-card p,
+.flight-card p,
+.empty-note {
   margin: 0;
   color: var(--muted);
   font-size: 13px;
@@ -588,6 +696,13 @@ output {
   }
 
   .destination-list {
+    grid-template-columns: 1fr;
+  }
+
+  .option-list,
+  .guide-list,
+  .flight-list,
+  .stay-list {
     grid-template-columns: 1fr;
   }
 

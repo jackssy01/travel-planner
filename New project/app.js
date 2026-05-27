@@ -87,6 +87,115 @@ const cityData = {
       ["DC Restaurant", "吉隆坡 · 公开榜单显示 5.0 候选；现代西餐/主厨菜单，Google Maps 需现场确认。", "https://www.google.com/maps/search/?api=1&query=DC%20Restaurant%20Kuala%20Lumpur"],
       ["DEWAKAN", "吉隆坡 · 公开榜单显示 5.0 候选；马来西亚现代餐饮，Google Maps 需现场确认。", "https://www.google.com/maps/search/?api=1&query=DEWAKAN%20Kuala%20Lumpur"]
     ],
+    options: [
+      {
+        name: "方案 A · 轻松打卡版",
+        bestFor: "第一次去、想少折腾、每天保留休息时间",
+        route: "亚庇 3 晚 + 吉隆坡 3 晚",
+        highlights: ["加雅街", "跳岛半日", "丹绒亚路日落", "茨厂街/REXKL", "双子塔夜景"],
+        note: "把神山改成亚庇市区和按摩，适合不想长时间坐车的人。"
+      },
+      {
+        name: "方案 B · 海岛自然版",
+        bestFor: "喜欢海、浮潜、山景和自然体验",
+        route: "亚庇 4 晚 + 吉隆坡 2 晚",
+        highlights: ["东姑阿都拉曼海洋公园", "神山公园", "昆达山", "Taman Tugu", "黑风洞"],
+        note: "亚庇多留一天，吉隆坡压缩成城市精华线。"
+      },
+      {
+        name: "方案 C · 吃喝本地版",
+        bestFor: "想按小红书式打卡和本地吃饭节奏走",
+        route: "亚庇 3 晚 + 吉隆坡 3 晚",
+        highlights: ["亚庇海鲜夜市", "怡丰茶室/本地茶餐室", "Kampung Baru", "茨厂街", "Bukit Bintang 夜生活"],
+        note: "景点少一点，把晚餐和夜间街区作为每天主线。"
+      }
+    ],
+    guides: [
+      {
+        name: "第一次去 · 稳妥攻略",
+        focus: "少换酒店、少早起、每天一个主目标",
+        tips: ["亚庇住 Gaya Street/Waterfront", "跳岛只选 1-2 个岛", "吉隆坡住 Bukit Bintang/KLCC", "把黑风洞安排在上午"]
+      },
+      {
+        name: "小红书打卡 · 拍照攻略",
+        focus: "日落、夜景、街区和咖啡店优先",
+        tips: ["丹绒亚路提前 45 分钟到", "水上清真寺避开正午", "REXKL + 鬼仔巷同半天", "KLCC 夜景安排晚餐后"]
+      },
+      {
+        name: "亲子/长辈 · 省体力攻略",
+        focus: "少爬坡、少暴晒、车程可控",
+        tips: ["神山一日线可改 Mari Mari 文化村", "跳岛选半日不贪多", "KL 多用 Grab", "中午安排商场或酒店休息"]
+      },
+      {
+        name: "吃货 · 本地餐攻略",
+        focus: "早餐茶餐室、夜市、街区小吃",
+        tips: ["亚庇早餐排怡丰/富源", "海鲜先问克价和加工费", "KL 晚上去 Kampung Baru", "茨厂街留给咖啡和小吃"]
+      },
+      {
+        name: "雨天备选 · 不扫兴攻略",
+        focus: "东南亚阵雨多，准备室内替代",
+        tips: ["亚庇改 Imago/Suria Sabah", "KL 改 REXKL/Pavilion/Suria KLCC", "跳岛前一天看海况", "随身带轻便雨衣"]
+      }
+    ],
+    stays: [
+      {
+        city: "亚庇",
+        area: "Gaya Street / Waterfront",
+        hotels: ["Hyatt Regency Kinabalu", "Le Méridien Kota Kinabalu", "The LUMA Hotel"],
+        why: "适合第一次去亚庇，走路能到市集、码头、海滨和很多餐厅。"
+      },
+      {
+        city: "亚庇",
+        area: "Imago / Sutera Harbour",
+        hotels: ["Kota Kinabalu Marriott Hotel", "Sutera Harbour Resort", "Hilton Kota Kinabalu"],
+        why: "更适合家庭或想住舒服一点的人，商场、泳池和打车动线更方便。"
+      },
+      {
+        city: "吉隆坡",
+        area: "Bukit Bintang / KLCC",
+        hotels: ["Pavilion Hotel Kuala Lumpur", "The RuMa Hotel and Residences", "EQ Kuala Lumpur"],
+        why: "适合购物、夜景和第一次去 KL，去双子塔、阿罗街、商场都省时间。"
+      },
+      {
+        city: "吉隆坡",
+        area: "Chinatown / Pasar Seni",
+        hotels: ["Four Points by Sheraton Chinatown", "Else Kuala Lumpur", "Mingle Highstreet"],
+        why: "适合喜欢咖啡、老街、REXKL 和步行探索的人，预算也更弹性。"
+      }
+    ],
+    foodPlan: [
+      ["亚庇早餐", "怡丰茶室、富源、加雅街咖啡店；点叻沙、牛杂粉、咖椰吐司。"],
+      ["亚庇晚餐", "海鲜夜市或 Sedco 一带；重点看当天海鲜价格和明码标价。"],
+      ["吉隆坡本地餐", "Kampung Baru 吃椰浆饭、沙爹、烤鸡；晚上更有氛围。"],
+      ["吉隆坡街区餐", "茨厂街/鬼仔巷/REXKL 适合咖啡、小吃和创意餐饮。"],
+      ["高预算一餐", "Nadodi、DC Restaurant 或 DEWAKAN；建议提前订位并确认菜单。"]
+    ],
+    flights: [
+      {
+        name: "推荐 1 · 深圳开口程最顺",
+        route: "深圳 SZX → 亚庇 BKI；亚庇 BKI → 吉隆坡 KUL；吉隆坡 KUL → 深圳 SZX",
+        airlines: "SZX-BKI 优先查 AirAsia 直飞；BKI-KUL 查 AirAsia、Malaysia Airlines、Batik Air；KUL-SZX 查 AirAsia、深圳航空等。",
+        why: "不走回头路，最贴合你的一周路线。订票平台选择“多城市/多程”，比三张单程更容易看清总价。"
+      },
+      {
+        name: "推荐 2 · 预算优先",
+        route: "深圳 SZX → 吉隆坡 KUL；吉隆坡 KUL → 亚庇 BKI；亚庇 BKI → 吉隆坡 KUL → 深圳 SZX",
+        airlines: "先锁深圳-吉隆坡往返，再单独买 KUL-BKI 往返；廉航重点比较含行李后的总价。",
+        why: "深圳到吉隆坡航班选择通常更多，价格可能更低；缺点是路线多一次折返。"
+      },
+      {
+        name: "推荐 3 · 省心舒适",
+        route: "深圳 SZX → 吉隆坡 KUL → 亚庇 BKI；亚庇 BKI → 吉隆坡 KUL；吉隆坡 KUL → 深圳 SZX",
+        airlines: "国际段和马来西亚国内段尽量选同一平台/同一航司组合，托运行李和改签规则更清楚。",
+        why: "适合带行李、亲子或长辈同行。若不是联程票，KUL 转机建议至少留 4 小时。"
+      },
+      {
+        name: "订票检查清单",
+        route: "SZX 是深圳宝安，BKI 是亚庇，KUL 是吉隆坡国际机场，注意不要把吉隆坡选成 SZB。",
+        airlines: "廉航重点看托运行李、随身行李重量、到达航站楼、改签费和红眼航班时间。",
+        why: "亚庇跳岛日前一晚尽量住市区；KLIA 到市区建议预留 60-90 分钟。深圳出发建议先搜开口程，再比价深圳-吉隆坡往返。"
+      }
+    ],
     plan: [
       ["10:30", "Day 1 亚庇抵达与加雅街", "住市中心或海滨一带，下午逛加雅街、澳洲坊和海滨，晚上吃海鲜夜市。"],
       ["08:30", "Day 2 跳岛与海边日落", "从 Jesselton Point 出发去东姑阿都拉曼海洋公园，傍晚回丹绒亚路看日落。"],
@@ -207,7 +316,37 @@ function renderDestinations() {
       `;
       list.appendChild(item);
     });
+  renderOptions(city);
+  renderGuides(city);
   renderRestaurants(city);
+  renderStayFood(city);
+  renderFlights(city);
+}
+
+function renderOptions(city) {
+  const list = $("#optionList");
+  const options = city.options || [];
+  list.innerHTML = "";
+
+  if (options.length === 0) {
+    list.innerHTML = "<p class=\"empty-note\">选择“亚庇 + 吉隆坡”后显示多方案路线。</p>";
+    return;
+  }
+
+  options.forEach((option) => {
+    const item = document.createElement("article");
+    item.className = "option-card";
+    item.innerHTML = `
+      <div>
+        <h3>${option.name}</h3>
+        <p>${option.bestFor}</p>
+      </div>
+      <strong>${option.route}</strong>
+      <ul>${option.highlights.map((highlight) => `<li>${highlight}</li>`).join("")}</ul>
+      <p>${option.note}</p>
+    `;
+    list.appendChild(item);
+  });
 }
 
 function renderRestaurants(city) {
@@ -229,6 +368,84 @@ function renderRestaurants(city) {
         <p>${note}</p>
       </div>
       <a class="map-link" href="${url}" target="_blank" rel="noreferrer">打开地图</a>
+    `;
+    list.appendChild(item);
+  });
+}
+
+function renderGuides(city) {
+  const list = $("#guideList");
+  const guides = city.guides || [];
+  list.innerHTML = "";
+
+  if (guides.length === 0) {
+    list.innerHTML = "<p class=\"empty-note\">选择“亚庇 + 吉隆坡”后显示攻略偏好。</p>";
+    return;
+  }
+
+  guides.forEach((guide) => {
+    const item = document.createElement("article");
+    item.className = "guide-card";
+    item.innerHTML = `
+      <h3>${guide.name}</h3>
+      <p>${guide.focus}</p>
+      <ul>${guide.tips.map((tip) => `<li>${tip}</li>`).join("")}</ul>
+    `;
+    list.appendChild(item);
+  });
+}
+
+function renderStayFood(city) {
+  const stayList = $("#stayList");
+  const foodList = $("#foodList");
+  const stays = city.stays || [];
+  const foodPlan = city.foodPlan || [];
+  stayList.innerHTML = "";
+  foodList.innerHTML = "";
+
+  if (stays.length === 0) {
+    stayList.innerHTML = "<p class=\"empty-note\">选择“亚庇 + 吉隆坡”后显示酒店区域建议。</p>";
+    return;
+  }
+
+  stays.forEach((stay) => {
+    const item = document.createElement("article");
+    item.className = "stay-card";
+    item.innerHTML = `
+      <span>${stay.city}</span>
+      <h3>${stay.area}</h3>
+      <p>${stay.why}</p>
+      <div>${stay.hotels.map((hotel) => `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${hotel} ${stay.city}`)}" target="_blank" rel="noreferrer">${hotel}</a>`).join("")}</div>
+    `;
+    stayList.appendChild(item);
+  });
+
+  foodPlan.forEach(([title, detail]) => {
+    const item = document.createElement("article");
+    item.className = "food-card";
+    item.innerHTML = `<h3>${title}</h3><p>${detail}</p>`;
+    foodList.appendChild(item);
+  });
+}
+
+function renderFlights(city) {
+  const list = $("#flightList");
+  const flights = city.flights || [];
+  list.innerHTML = "";
+
+  if (flights.length === 0) {
+    list.innerHTML = "<p class=\"empty-note\">选择“亚庇 + 吉隆坡”后显示机票组合建议。</p>";
+    return;
+  }
+
+  flights.forEach((flight) => {
+    const item = document.createElement("article");
+    item.className = "flight-card";
+    item.innerHTML = `
+      <h3>${flight.name}</h3>
+      <strong>${flight.route}</strong>
+      <p>${flight.airlines}</p>
+      <p>${flight.why}</p>
     `;
     list.appendChild(item);
   });
